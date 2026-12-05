@@ -21,7 +21,7 @@
 ## 安装
 
 1. 从 [Releases](../../releases) 下载最新的 `rhine-archive-terminal-<version>.zip`。
-2. 解压到 `<你的 vault>/.obsidian/plugins/rhine-archive-terminal/`，保证该目录下直接是 `manifest.json`、`main.js`、`styles.css`。
+2. 解压后把整个文件夹放到 `<你的 vault>/.obsidian/plugins/`，目录里应直接有 `manifest.json`、`main.js`、`app.js`、`app.css`。Windows「全部解压缩」生成的 `rhine-archive-terminal-<版本>` 文件夹可以直接用，**不需要改名**（1.0.1 起插件跟随实际安装目录）。
 3. 在 Obsidian 中打开 **设置 → 第三方插件**，关闭安全模式，刷新列表并启用 **Rhine Archive Terminal**。
 4. 点击左侧 ribbon 的档案图标，或执行命令 **Rhine Archive Terminal: 打开档案终端**。
 
